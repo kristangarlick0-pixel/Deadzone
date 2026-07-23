@@ -1,0 +1,287 @@
+<<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dead Zone</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ======================================================
+     TITLE SCREEN
+====================================================== -->
+
+<section id="titleScreen" class="screen">
+
+    <div class="backgroundOverlay"></div>
+
+    <div class="titleMenu">
+
+        <h1>DEAD ZONE</h1>
+
+        <p class="subtitle">
+            A Sci-Fi Horror Survival Experience
+        </p>
+
+        <div class="menuButtons">
+
+            <button id="startBtn">
+                START MISSION
+            </button>
+
+            <button id="instructionsBtn">
+                MISSION FILE
+            </button>
+
+            <button id="creditsBtn">
+                CREDITS
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ======================================================
+     MISSION FILE
+====================================================== -->
+
+<section id="missionScreen" class="screen hidden">
+
+    <div class="terminal">
+
+        <div class="terminalHeader">
+
+            <span>USS ARGOS TERMINAL</span>
+
+            <span class="warning">
+                CONNECTION LOST
+            </span>
+
+        </div>
+
+        <div class="terminalBody">
+
+            <h1>MISSION FILE</h1>
+
+            <hr>
+
+            <h2>BACKGROUND</h2>
+
+            <p>
+
+                During a routine resupply mission your ship entered an
+                unexplored cosmic anomaly known as the Dead Zone.
+
+                Moments later every communication and navigation system
+                failed.
+
+                Unknown lifeforms have boarded the vessel.
+
+            </p>
+
+            <h2>PRIMARY OBJECTIVES</h2>
+
+            <ul>
+
+                <li>Restore power to damaged ship systems.</li>
+
+                <li>Explore every sector of the ship.</li>
+
+                <li>Avoid hostile creatures.</li>
+
+                <li>Destroy the source of the infestation.</li>
+
+                <li>Survive until arrival.</li>
+
+            </ul>
+
+            <h2>CONTROLS</h2>
+
+            <p>
+
+                Move ........ WASD / Arrow Keys
+
+                <br><br>
+
+                Interact .... E
+
+            </p>
+
+        </div>
+
+        <div class="terminalButtons">
+
+            <button id="beginMission">
+
+                BEGIN MISSION
+
+            </button>
+
+            <button id="backBtn">
+
+                RETURN
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ======================================================
+     GAMEPLAY
+====================================================== -->
+
+<section id="gameScreen" class="screen hidden">
+
+    <header class="hud">
+
+        <div>
+
+            ❤️ Health:
+            <span id="health">
+                100
+            </span>
+
+        </div>
+
+        <div>
+
+            ⏱ Time:
+            <span id="timer">
+                05:00
+            </span>
+
+        </div>
+
+        <div>
+
+            Objective:
+            Restore Engine Power
+
+        </div>
+
+    </header>
+
+    <main id="gameArea">
+
+        <div id="player">
+
+        </div>
+
+        <div id="powerConsole">
+
+            POWER
+
+        </div>
+
+        <div id="monster">
+
+            ?
+
+        </div>
+<div class="objectiveBox">
+
+    <h3>OBJECTIVES</h3>
+
+    <p id="objectiveText">
+
+        Restore Engine Power
+
+    </p>
+
+</div>
+
+    </main>
+
+</section>
+
+<!-- ======================================================
+     GAME OVER
+====================================================== -->
+
+<section id="gameOverScreen" class="screen hidden">
+
+    <div class="endPanel">
+
+        <h1>
+
+            MISSION FAILED
+
+        </h1>
+
+        <p>
+
+            The infestation has spread throughout the ship.
+
+        </p>
+
+        <button id="restartBtn">
+
+            RESTART
+
+        </button>
+
+        <button id="mainMenuBtn">
+
+            MAIN MENU
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ======================================================
+     VICTORY
+====================================================== -->
+
+<section id="victoryScreen" class="screen hidden">
+
+    <div class="endPanel">
+
+        <h1>
+
+            MISSION COMPLETE
+
+        </h1>
+
+        <p>
+
+            The threat has been eliminated.
+
+            The crew is safe.
+
+        </p>
+
+        <button id="playAgainBtn">
+
+            PLAY AGAIN
+
+        </button>
+
+        <button id="victoryMenuBtn">
+
+            MAIN MENU
+
+        </button>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
