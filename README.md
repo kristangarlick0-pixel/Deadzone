@@ -1,67 +1,92 @@
-# DEAD ZONE
+# Project Title
 
-A top-down sci-fi horror survival game built using **HTML, CSS, and JavaScript**.
-
-## Overview
-
-Dead Zone places the player aboard the abandoned spacecraft **USS ARGOS**, where a catastrophic power failure has left the ship dark and vulnerable. An alien organism has infiltrated the vessel, and the player's objective is to restore power before being caught.
-
-This project was created as a web-based game demonstrating responsive interface design, JavaScript programming, and interactive gameplay.
+**Dead Zone**
 
 ---
 
-## Story
+## Project Option
 
-The USS ARGOS has suffered a complete systems failure after an unknown lifeform breached the ship.
-
-Life support is failing.
-
-Security systems are offline.
-
-Power must be restored before the alien reaches you.
-
-Can you survive long enough to bring the ship back online?
+**Simple Browser Game**
 
 ---
 
-## Features
+## Project Description
 
-- Main Menu
-- Mission Briefing Screen
-- Responsive Game Interface
-- WASD Player Movement
-- Collision Detection
-- Five Minute Survival Timer
-- Alien Enemy AI
-- Interactive Generator Objective
-- Victory Screen
-- Game Over Screen
-- Pixel Art Graphics
-- Sci-Fi Terminal Interface
+Dead Zone is a top-down sci-fi horror survival game created using HTML, CSS, and JavaScript. Players explore the abandoned USS ARGOS while avoiding a dangerous alien creature and racing against a five-minute countdown timer. The objective is to restore power to the ship by locating the generator before time expires or the player loses all of their health. The game includes multiple screens, responsive design, interactive gameplay, and a mission briefing presented through a futuristic terminal interface.
 
 ---
 
-## Controls
+## Theme Interpretation
 
-| Key | Action |
-|------|--------|
-| W | Move Up |
-| A | Move Left |
-| S | Move Down |
-| D | Move Right |
-| E | Restore Power |
+This project responds to the theme of **Space** by placing the player aboard a disabled spacecraft drifting through deep space. The isolated setting, damaged ship systems, dark corridors, and hostile alien create a suspenseful science-fiction atmosphere. The terminal-style menus, futuristic HUD, and spaceship environment reinforce the feeling of surviving alone in space.
 
 ---
 
-## Objective
+## Intended User or Player
 
-Your mission is to:
+Dead Zone is designed for players who enjoy science-fiction, horror, and survival games. The game is intended to provide a short but engaging browser-based experience that is easy to learn while still offering a challenge.
 
-1. Explore the ship.
-2. Avoid the alien.
-3. Reach the power generator.
-4. Press **E** to restore power.
-5. Escape before time runs out.
+---
+
+## User or Player Goal
+
+The player's objective is to survive long enough to locate the ship's power generator and restore power before the timer expires or the alien catches them. Successfully restoring power completes the mission and displays the victory screen.
+
+---
+
+## Main Features
+
+- Interactive title screen
+- Mission briefing terminal
+- Responsive user interface
+- Top-down player movement
+- Alien enemy AI
+- Health system
+- Five-minute countdown timer
+- Collision detection
+- Interactive power generator
+- Mission objective tracking
+- Victory screen
+- Game over screen
+
+---
+
+## JavaScript Features
+
+JavaScript controls all gameplay interactions throughout the project. These features include:
+
+- Screen navigation between menus and gameplay
+- Keyboard controls using WASD
+- Collision detection
+- Countdown timer
+- Alien movement and damage system
+- Interactive power generator using the **E** key
+- Health management
+- Objective updates
+- Victory and game over conditions
+- Continuous game loop using `requestAnimationFrame()`
+
+---
+
+## Responsive Design
+
+The project uses responsive CSS to adapt the interface to different screen sizes. The game window scales while maintaining its aspect ratio, and menu layouts, buttons, HUD elements, and interface components adjust to provide a consistent experience across different desktop screen sizes.
+
+---
+
+## User Testing
+
+The game was tested repeatedly throughout development to verify player movement, collision detection, menu navigation, timer functionality, and objective completion. Testing revealed issues with overlapping screens, collision placement, and gameplay flow. These issues were corrected through multiple revisions to improve stability and usability.
+
+---
+
+## Revisions
+
+1. Redesigned the mission briefing into a futuristic terminal interface to better match the science-fiction theme.
+
+2. Reorganized the JavaScript structure to improve menu navigation, game flow, and overall code organization.
+
+3. Improved player movement, collision detection, timer functionality, and implemented a dedicated victory screen when the ship's power is restored.
 
 ---
 
@@ -70,100 +95,35 @@ Your mission is to:
 - HTML5
 - CSS3
 - JavaScript (ES6)
-
----
-
-## Project Structure
-
-```
-Dead Zone
-│
-├── index.html
-├── style.css
-├── script.js
-│
-└── images
-    ├── map.png
-    ├── player.png
-    ├── alien.png
-    ├── generator.png
-    ├── gun.png
-    └── title-background.png
-```
-
----
-
-## Gameplay
-
-### Main Menu
-
-Players begin at the main menu where they can:
-
-- Start Mission
-- View Mission File
-- View Credits
-
-### Mission Briefing
-
-The mission terminal explains:
-
-- Story
-- Controls
-- Objectives
-
-### Gameplay
-
-Players navigate the USS ARGOS while avoiding an alien creature.
-
-The HUD displays:
-
-- Health
-- Remaining Time
-- Current Objective
-
-The game ends when:
-
-- Health reaches zero
-- Time expires
-- Power is restored
-
----
-
-## Future Improvements
-
-Planned features include:
-
-- Flashlight system
-- Dynamic lighting
-- Sound effects
-- Alien patrol routes
-- Shooting mechanics
-- Multiple levels
-- Save system
-- Difficulty settings
-- Animated sprites
-- Particle effects
-
----
-
-## Screens
-
-- Title Screen
-- Mission Screen
-- Gameplay
-- Victory Screen
-- Game Over Screen
+- GitHub
+- GitHub Pages
 
 ---
 
 ## Credits
 
-**Developer:** Kristan Garlick
+### Fonts
+- Google Fonts – Orbitron
 
-Created as part of a web game development project using HTML, CSS, and JavaScript.
+### Development Tools
+- Visual Studio Code
+- GitHub
+- GitHub Pages
+- ChatGPT (planning, debugging, documentation, and programming assistance)
+
+### Inspiration
+- Alien: Isolation
+- Dead Space
+- Archero
+- Classic top-down survival games
+
+### Assets
+- Custom pixel-art sprites created for the project
+- Custom spaceship map
+- Custom favicon and game logo
 
 ---
 
-## License
+## Future Improvements
 
-This project was created for educational purposes.
+Given additional development time, I would add dynamic lighting with a flashlight system, improved alien AI featuring patrol and search behaviors, sound effects, background music, shooting mechanics, animated sprites, particle effects, collectible items, additional objectives, multiple spacecraft levels, and a save system. These improvements would increase immersion, replayability, and overall gameplay depth.
