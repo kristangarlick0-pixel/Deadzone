@@ -205,10 +205,15 @@ restartBtn.addEventListener("click",()=>{
 
 playAgainBtn.addEventListener("click",()=>{
 
+    resetPlayer();
+
+    resetTimer();
+
+    powerRestored = false;
+
     startGame();
 
 });
-
 
 // Main Menu
 
@@ -225,12 +230,13 @@ mainMenuBtn.addEventListener("click",()=>{
 
 victoryMenuBtn.addEventListener("click",()=>{
 
+    powerRestored = false;
+
     stopGame();
 
     showTitle();
 
 });
-
 
 /*=====================================================
     INITIALIZE
@@ -550,21 +556,35 @@ function updateInteraction(){
     RESTORE POWER
 =====================================================*/
 
+/*=====================================================
+    RESTORE POWER
+=====================================================*/
+
 function restorePower(){
+
+    if(powerRestored) return;
 
     powerRestored = true;
 
+    stopGame();
+
     powerConsole.style.background = "#00aa55";
-
     powerConsole.style.borderColor = "#66ff99";
-
     powerConsole.innerHTML = "ONLINE";
 
-    setObjective("Power Restored");
+    setObjective("MISSION COMPLETE");
+
+    // Hide the interaction prompt
+    interactPrompt.style.display = "none";
+
+    // Small delay before showing the victory screen
+    setTimeout(() => {
+
+        showVictory();
+
+    }, 1500);
 
 }
-
-
 /*=====================================================
     KEYBOARD INTERACTION
 =====================================================*/
